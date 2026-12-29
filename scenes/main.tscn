@@ -1,0 +1,58 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ShopHUD.tscn" id="2_hud"]
+[ext_resource type="Script" path="res://scripts/systems/shop_navigation.gd" id="3_nav"]
+[ext_resource type="Script" path="res://scripts/systems/customer_visit_manager.gd" id="4_visit_mgr"]
+[ext_resource type="Script" path="res://scripts/ui/phase3_debug_panel.gd" id="5_debug"]
+[ext_resource type="Script" path="res://scripts/gameplay/order_manager.gd" id="6_order_mgr"]
+[ext_resource type="Script" path="res://scripts/gameplay/day_controller.gd" id="7_day_ctrl"]
+[ext_resource type="Script" path="res://scripts/feedback/feedback_manager.gd" id="8_feedback"]
+[ext_resource type="Script" path="res://scripts/community/community_manager.gd" id="9_community"]
+
+[node name="SampayKapePreview" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="ShopNavigation" type="NavigationRegion3D" parent="."]
+script = ExtResource("3_nav")
+
+[node name="World" type="Node3D" parent="."]
+
+[node name="Characters" type="Node3D" parent="."]
+
+[node name="CustomerVisitManager" type="Node" parent="."]
+script = ExtResource("4_visit_mgr")
+
+[node name="OrderManager" type="Node" parent="."]
+script = ExtResource("6_order_mgr")
+
+[node name="DayController" type="Node" parent="."]
+script = ExtResource("7_day_ctrl")
+
+[node name="FeedbackManager" type="Node" parent="."]
+script = ExtResource("8_feedback")
+
+[node name="CommunityManager" type="Node" parent="."]
+script = ExtResource("9_community")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+current = true
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.72, 0.28, 0)
+light_color = Color(1, 0.962, 0.908, 1)
+light_energy = 0.56
+shadow_enabled = true
+shadow_opacity = 0.26
+shadow_blur = 2.2
+
+[node name="FillLight" type="OmniLight3D" parent="."]
+position = Vector3(-1.5, 4.8, 6.2)
+light_color = Color(0.98, 0.965, 0.935, 1)
+light_energy = 0.18
+omni_range = 20.0
+
+[node name="ShopHUD" parent="." instance=ExtResource("2_hud")]
+
+[node name="Phase3DebugPanel" type="CanvasLayer" parent="."]
+script = ExtResource("5_debug")

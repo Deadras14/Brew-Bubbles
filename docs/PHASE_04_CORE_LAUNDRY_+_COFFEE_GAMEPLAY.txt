@@ -1,0 +1,52 @@
+SAMPAY & KAPE — PHASE 4: CORE LAUNDRY + COFFEE GAMEPLAY
+Godot 4.8 · Android + iOS
+
+Execute PHASE 4 only. This is the first full gameplay phase. Preserve all systems created in Phases 0–3.
+
+GOAL
+Implement the satisfying dual-service loop: process laundry while preparing coffee, with simple one-tap station actions and clear order progress.
+
+LAUNDRY FLOW
+1. Receive a laundry basket and order ticket.
+2. Inspect the order category (everyday, delicate, bulky) and any special note.
+3. Choose a wash mode: Quick, Normal, or Gentle. Start with only one or two choices; unlock the rest later.
+4. Load a washer and start the cycle. The machine has a visible progress indicator and gentle animation / sound.
+5. When ready, move laundry to the dryer or choose the sampayan when weather allows.
+6. Fold at the folding station, package in a paper / cloth bag, and hand the order back to the correct customer.
+
+COFFEE FLOW
+1. A customer asks for a drink and the order card shows the recipe clearly.
+2. Choose the right cup, brew / mix at the station, add the correct milk or topping, then serve.
+3. Starter menu: Kapeng Barako, Iced Latte, Tsokolate, and Calamansi Cooler. Add a small snack option later, but do not overload the first tutorial.
+4. Use a short, satisfying progress action for brewing. Do not require repeated rapid tapping or precise timing.
+
+SIGNATURE COMBO — “KAPE HABANG ANTAY”
+A laundry customer may order a drink while the machine is running. Completing both orders in the same visit grants a modest coin bonus and relationship points. The combo should feel like a thoughtful service, not a forced requirement. No penalty if the customer only buys one service.
+
+TASKS
+- Build an OrderManager that tracks laundry tickets and drink tickets separately and associates them with the correct customer visit.
+- Add clear cards with customer name, requested service, status, and remaining processing time. Use friendly icons and avoid covering the world.
+- Add station interaction states and prevent invalid actions (e.g. folding wet clothes, serving the wrong drink, starting an occupied washer).
+- Use real elapsed gameplay time, paused correctly when the game is paused. Order timers must be tunable from data.
+- Give generous early patience and only increase load gradually. Customer queue capacity must match the shop layout.
+- Award coins, service quality, and relationship progress only when an order is correctly completed. Show what caused each reward.
+- Add a day clock and a 4–5 minute early-game shift, but allow a paused game and accessible speed settings if needed.
+- Create a clear end-of-day result screen with earnings, completed orders, mistakes (if any) phrased gently, and one next goal.
+- Ensure the economy cannot soft-lock the player. There must always be a way to earn enough to continue.
+
+TESTS
+- Complete one full laundry order and one full drink order.
+- Complete a combo order and confirm reward calculations.
+- Attempt invalid station actions and confirm helpful guidance appears.
+- Pause during machine processing; time stops and resumes correctly.
+- Close a day and verify the report matches the actual completed orders.
+
+DONE WHEN
+The player can run a short day, process both services, earn coins, and understand exactly what to do without reading a manual.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

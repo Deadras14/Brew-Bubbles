@@ -1,0 +1,38 @@
+SAMPAY & KAPE — PHASE 6: CUSTOMER STORIES, COLLECTION & LONG-TERM GOALS
+Godot 4.8 · Android + iOS
+
+Execute PHASE 6 only. Do not add manipulative retention systems.
+
+GOAL
+Give players a gentle reason to keep growing the shop through regular customers, short character stories, a neighbourhood album, and optional daily goals.
+
+TASKS
+1. Create at least 8 regular customer profiles. Each needs an original name, visual design, personality, preferred laundry type or drink, schedule pattern, friendship milestones, and a short personal story arc.
+2. Add a relationship system with visible hearts / friendship progress. Relationship progress should come from kind service, correct preferences, and occasional story choices. Avoid romance as the default mechanic; this is a friendly community shop.
+3. Create a Neighbourhood Album / Journal that records each customer, their favourite order, one or more story moments, and a small keepsake illustration or icon.
+4. Write concise dialogue snippets that feel natural for a fictional Filipino neighbourhood. Use warm Taglish / Filipino phrasing only where appropriate and keep text readable. Do not rely on stereotypes or generic placeholder writing.
+5. Add 3 optional day goals selected from a balanced pool, e.g. complete 2 laundry tickets, serve 3 hot drinks, or finish 1 combo. Goals must never be required to survive or pay essential costs.
+6. Add a clear next unlock teaser after each day: a new drink, decoration, machine upgrade, customer story, or small shop expansion. Show the actual unlock condition and progress.
+7. Add a small neighbourhood map / postcard collection that unlocks when relationships grow. Each postcard should reveal a place, person, or slice of neighbourhood life.
+8. Allow missed days without losing hearts, streaks, orders, or rewards. No daily login streaks, countdown pressure, or “come back now” notifications.
+9. Keep the album usable offline and save all unlocked story flags locally.
+
+STARTER REGULARS
+Create distinct roles rather than copying characters from the references: e.g. an early-rising baker, a student who studies over iced coffee, a gardener with muddy work clothes, a bike repairer, a market vendor, a retired teacher, a delivery rider, and a young parent. Choose original names, details, and arcs.
+
+TESTS
+- Relationship points update only on intended events.
+- Customer stories unlock once and remain unlocked.
+- Optional goals can be completed without blocking core progression.
+- Next unlock is always understandable and reachable.
+- A player who returns after several skipped in-game / real-world days loses nothing.
+
+DONE WHEN
+Customers feel memorable, the journal rewards curiosity, and each day offers a clear but optional next milestone.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

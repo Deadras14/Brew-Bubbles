@@ -1,0 +1,43 @@
+SAMPAY & KAPE — PHASE 8: UPGRADES, STAFF, ECONOMY & 30-DAY PROGRESSION
+Godot 4.8 · Android + iOS
+
+Execute PHASE 8 only. Use the existing balance data and save versioning.
+
+GOAL
+Create meaningful upgrades and a steady 30-day progression that always leaves the player a fair path forward.
+
+UPGRADE CATEGORIES
+- Laundry: washer capacity / cycle speed, dryer efficiency, folding station quality, extra basket, indoor rack.
+- Café: improved espresso machine, extra drink recipes, cup / ingredient storage, seating, pastry display.
+- Supplies: detergent, fabric softener, coffee beans, milk, cups, and optional decorations. Supplies must be replenishable through normal earned currency.
+- Décor: plants, rugs, wall art, lamp styles, signage, table variations, seasonal-but-not-time-limited items.
+- Staff: laundry helper, café helper, and general assistant. Each has a clear role and a manageable wage / shift cost.
+
+TASKS
+1. Create an upgrade shop with preview, cost, effect, and a clear “owned / available / locked” state.
+2. Each upgrade must change either gameplay, capacity, quality, convenience, or visible appearance. Do not add upgrades that only inflate a number with no noticeable benefit.
+3. Add a staff schedule and task assignment. Staff should automate a small number of tasks but never remove all player agency. Staff can be paused or reassigned.
+4. Model earnings and expenses in a transparent economy. Show gross revenue, supply cost, wages, bonuses, and net earnings at day end.
+5. Plan a 30-day progression curve with unlocks every few days. Provide the complete table of day, unlock, expected orders, expected revenue band, and meaningful upgrade choice in a separate document.
+6. Prevent soft locks: the player must always have a basic service they can run, a way to restock essential supplies, and a minimum viable path to recover from low funds.
+7. Let decorations be purchased with earned coins. Do not use loot boxes, gambling-like random rewards, premium currency, or time-limited FOMO rotations.
+8. Allow player choice: for example, upgrade washer speed or café capacity first. Both routes must remain viable.
+9. Tune staff wages so hiring feels helpful and not an irreversible trap. Make wages pause when the shop is closed if that is the simplest fair model.
+10. Add save migration for any new upgrade / inventory / staff fields.
+
+TESTS
+- Every upgrade changes the intended value or visual object.
+- The player can complete the core loop with starting equipment and without hiring.
+- No progression state produces negative currency with no recovery path.
+- Staff never block a station or duplicate an order reward.
+- 30-day simulation shows a fair progression curve without an extreme grind.
+
+DONE WHEN
+The player has meaningful shop-building choices, staff are useful but optional, and the 30-day economy is documented and soft-lock resistant.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

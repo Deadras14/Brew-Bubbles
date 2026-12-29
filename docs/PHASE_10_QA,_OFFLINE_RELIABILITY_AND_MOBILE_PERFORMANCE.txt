@@ -1,0 +1,41 @@
+SAMPAY & KAPE — PHASE 10: QA, OFFLINE RELIABILITY & MOBILE PERFORMANCE
+Godot 4.8 · Android + iOS
+
+Execute PHASE 10 only. Do not add new gameplay features unless a test requires a narrowly scoped fix.
+
+GOAL
+Stabilize the game for longer sessions and real Android / iOS devices. Report tests honestly.
+
+TEST AREAS
+1. Gameplay: order acceptance, all laundry states, all drink recipes, combo flow, customer queues, staff tasks, weather retrieval, day transition, upgrade purchases, and story unlocks.
+2. Save data: fresh install, save/load, app force-close during a day, interruption during a machine cycle, app background/resume, malformed save, old save version migration, and reset confirmation.
+3. Offline: airplane mode, cold start without network, and no accidental network dependency from any plugin / asset.
+4. Mobile input: touch accuracy, double tap prevention, gesture conflicts, safe areas, screen scaling, orientation lock, and device pause/resume.
+5. Performance: FPS, memory, draw calls, shader compilation stutter, loading time, thermal behaviour, battery use, and exported build size.
+6. Stability: customers stuck in navigation, duplicate rewards, blocked stations, invisible collision walls, order timers continuing while paused, and orphaned UI panels.
+
+TASKS
+- Provide a reproducible checklist and a test build configuration for Android and iOS.
+- Add debug logging behind a setting so normal players do not see verbose messages.
+- Add a safe recovery path for a stuck customer / order and a save backup before schema migration.
+- Profile the actual scene on a low-to-mid-range device if one is available. Reduce costly shadows, particles, transparent layers, and excessive simultaneous animations.
+- Use object pooling for repeated visual effects and reuse customer scenes where appropriate.
+- Run a simulation of at least 20 in-game minutes, then do a real 20-minute playtest with no crash or stuck state.
+- Prepare a small friend-test script with questions about clarity, pacing, enjoyment, customer behaviour, and which upgrade they wanted next. Do not collect personal information that is not needed.
+- Separate verified results from tests that could not be run. Never say “tested on iOS/Android” unless it actually was.
+
+TEST DELIVERABLES
+- `docs/QA_TEST_PLAN.md`
+- `docs/KNOWN_ISSUES.md`
+- A table of device / OS / resolution / renderer / FPS / result when actual device data is available.
+- Exact steps to reproduce each open bug.
+
+DONE WHEN
+A tester can play for 20 minutes, close and reopen the app without losing progress, and complete the core gameplay without crashes, stuck customers, or duplicate rewards.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

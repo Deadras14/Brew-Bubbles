@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "M_Wall_Mint"
+albedo_color = Color(0.659, 0.816, 0.745, 1)
+roughness = 0.86

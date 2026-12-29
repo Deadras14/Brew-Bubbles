@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "M_Wood_Trim"
+albedo_color = Color(0.608, 0.455, 0.306, 1)
+roughness = 0.78

@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "M_Wood_Honey"
+albedo_color = Color(0.851, 0.749, 0.604, 1)
+roughness = 0.85

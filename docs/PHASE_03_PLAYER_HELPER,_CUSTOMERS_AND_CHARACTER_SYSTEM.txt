@@ -1,0 +1,38 @@
+SAMPAY & KAPE — PHASE 3: PLAYER HELPER, CUSTOMERS & CHARACTER SYSTEM
+Godot 4.8 · Android + iOS
+
+Execute PHASE 3 only. Preserve the shop layout and architecture.
+
+GOAL
+Bring the shop to life with a player-controlled helper and a small cast of memorable customers. Use original designs and diverse, respectful character styling.
+
+IMPORTANT ASSET NOTE
+The provided chibi_customer_placeholder.glb and chibi_barista_placeholder.glb are static unrigged stand-ins. Do not call them fully animated. For the actual character system, create or import original rigged models with a documented skeleton and animation clips. If a complete rigged model is not yet available, implement a temporary simple character controller using separate body parts or placeholder movement, and clearly label that limitation.
+
+TASKS
+1. Implement PlayerHelper with tap-to-move controls and a clear destination marker. The helper should walk to a selected station, turn toward it, perform a short work animation, and return to idle.
+2. Implement Customer scenes with configurable profile data: name, visual variation, outfit palette, preferred service, favourite drink, patience, personality tags, and story flags.
+3. Build a customer state machine: entering → queueing → ordering → waiting / sitting → receiving service → leaving happily. Add alternate states for completed combo, gentle reminder, and leaving after a fair patience window.
+4. Customers must spawn at the exterior entrance, follow a valid route, stand at queue markers, sit at café seats when available, and exit without clipping through walls or furniture.
+5. Use NavigationRegion3D / NavigationAgent3D only if the navigation mesh is baked and tested. Otherwise use authored waypoints for this compact shop. Pick the simpler reliable solution and document it.
+6. Implement a small animation set: idle, walk, carry basket, carry cup, work, happy, disappointed / waiting. Add light secondary motion such as head turns and hand gestures. No uncanny rapid movement.
+7. Create at least 6 distinct starter customers using original designs. Vary skin tone, hairstyle, age presentation, body proportions, clothing, and personality without caricature. Keep the designs family-friendly.
+8. Add simple collision avoidance and queue slot reservation so customers do not occupy the same space. Prevent stuck state with a timeout and safe recovery point.
+9. Customer reactions should be readable: a gentle smile, small icon bubble, or short emote. Do not use harsh angry animations or shaming language.
+
+TESTS
+- Customer follows the intended path from door to queue / seat and back out.
+- Player helper moves to tapped stations and does not pass through walls.
+- Several customers can queue without stacking on top of each other.
+- No customer remains stuck forever; recovery path works.
+- Placeholder limitations and rig requirements are documented.
+
+DONE WHEN
+A full customer visit can play from entrance to exit reliably, and the helper can move between the café and laundry zones.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/characters/Customer.tscn" id="1_base"]
+
+[node name="CustomerIko" instance=ExtResource("1_base")]
+model_path = "res://assets/models/characters/customer_iko.glb"
+display_name = "Iko"
+variant_id = "customer_iko"
+target_height = 1.71

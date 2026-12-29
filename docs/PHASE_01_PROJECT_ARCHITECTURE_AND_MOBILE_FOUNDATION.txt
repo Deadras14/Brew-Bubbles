@@ -1,0 +1,45 @@
+SAMPAY & KAPE — PHASE 1: PROJECT ARCHITECTURE & MOBILE FOUNDATION
+Godot 4.8 · Android + iOS
+
+Execute PHASE 1 only. Follow MASTER_RULES.txt and preserve the verified Phase 0 previews.
+
+GOAL
+Turn the preview into a maintainable offline game foundation without changing its visible layout or removing any working asset.
+
+CREATE / ORGANIZE THIS STRUCTURE (adapt only when the existing project already has a good equivalent)
+- res://autoload/game_state.gd — current day, shop status, player currency, progression flags, high-level signals.
+- res://autoload/save_manager.gd — versioned local save/load, defaults, validation, recovery.
+- res://autoload/audio_manager.gd — music and SFX buses / playback entry points (silent-safe until audio exists).
+- res://autoload/settings_manager.gd — music, SFX, vibration, UI scale, reduced motion.
+- res://data/balance_data.gd or Resources — tuning values kept out of gameplay scripts.
+- res://scenes/shop/ — shop shell and station scenes.
+- res://scenes/customers/ — customer scenes.
+- res://scenes/ui/ — HUD and reusable panels.
+- res://scripts/systems/ — day, order, weather, economy systems as later phases need them.
+
+TASKS
+1. Inspect the existing preview implementation. Split responsibilities into small scripts/scenes without changing the current visual preview.
+2. Add autoload singletons with names that do not conflict with built-in Godot classes. Register them in project.godot and confirm the autoload paths resolve.
+3. Define typed data models for LaundryOrder, DrinkOrder, CustomerProfile, and DayResult. Use custom Resources or simple typed RefCounted classes; choose the least fragile design for Godot 4.8.
+4. Put starting balances, order times, customer patience, costs, and rewards in one clearly documented balance resource/config. Do not bury balancing values throughout scripts.
+5. Implement versioned offline save data in user://. Save currency, day, unlocked stations, upgrades, customer relationship values, settings, and shop name. Add safe defaults and validation. A corrupt save must not crash the game.
+6. Add pause/resume support and handle app focus loss gracefully. Pausing must stop gameplay timers, not corrupt an order.
+7. Keep the preview controls usable and connect the Open/Close state to GameState rather than a local-only preview variable.
+8. Add a project architecture diagram in docs and explain the signal flow in plain language.
+
+TESTS
+- Fresh install starts with sensible defaults.
+- Save, quit, reopen, and load preserve the same day and currency.
+- Missing or malformed save values fall back safely.
+- App pause/resume does not advance timers while paused.
+- Existing two preview scenes still work.
+
+DONE WHEN
+The project has a clean, documented architecture, reliable local save/load, central balance data, and no regression in the previews.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

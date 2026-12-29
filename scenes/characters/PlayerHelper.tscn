@@ -1,0 +1,60 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/player_helper.gd" id="1_helper_script"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_helper"]
+radius = 0.32
+height = 1.7
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_interact"]
+height = 1.6
+radius = 0.75
+
+[node name="PlayerHelper" type="CharacterBody3D"]
+script = ExtResource("1_helper_script")
+model_path = "res://assets/models/characters/staff_barista.glb"
+display_name = "Ate Mia (You)"
+target_height = 1.7
+show_name_label = true
+enable_idle_bob = true
+
+[node name="ModelPivot" type="Node3D" parent="."]
+
+[node name="CarrySocket" type="Marker3D" parent="ModelPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0.44)
+
+[node name="GroundCheck" type="Marker3D" parent="."]
+
+[node name="InteractionPoint" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0.55)
+
+[node name="NameLabelAnchor" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.98, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("CapsuleShape3D_helper")
+
+[node name="InteractionArea" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="InteractionAreaShape" type="CollisionShape3D" parent="InteractionArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("CylinderShape3D_interact")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.28
+target_desired_distance = 0.34
+radius = 0.34
+
+[node name="NameLabel" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.98, 0)
+visible = true
+billboard = 1
+no_depth_test = true
+modulate = Color(0.18, 0.42, 0.37, 1)
+outline_modulate = Color(1, 0.97, 0.91, 1)
+text = "Ate Mia (You)"
+font_size = 34
+outline_size = 10

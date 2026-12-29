@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "M_Char_Cream"
+albedo_color = Color(0.953, 0.914, 0.824, 1)
+roughness = 0.68

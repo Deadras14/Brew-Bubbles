@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "M_Char_Sage"
+albedo_color = Color(0.627, 0.753, 0.635, 1)
+roughness = 0.65

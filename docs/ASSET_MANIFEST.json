@@ -1,0 +1,287 @@
+{
+  "project": "Sampay & Kape",
+  "engine": "Godot 4.8",
+  "source_archive": "Archive(3).zip (extracted into res://assets/)",
+  "licence_status": "NOT VERIFIED - No licence documents, source URLs, or receipts were included.",
+  "total_source_glbs": 37,
+  "unique_glbs": 30,
+  "duplicates_removed": [
+    {
+      "duplicate_filename": "mannequin-man (1).glb",
+      "size_bytes": 3316172,
+      "sha256": "489823cc4c25c07cc4a83b9c1b460e70e26e7492fbed7fc423dfc9f459b1d204"
+    },
+    {
+      "duplicate_filename": "mannequin-man (2).glb",
+      "size_bytes": 3316172,
+      "sha256": "489823cc4c25c07cc4a83b9c1b460e70e26e7492fbed7fc423dfc9f459b1d204"
+    },
+    {
+      "duplicate_filename": "mannequin-man (3).glb",
+      "size_bytes": 3316172,
+      "sha256": "489823cc4c25c07cc4a83b9c1b460e70e26e7492fbed7fc423dfc9f459b1d204"
+    },
+    {
+      "duplicate_filename": "mannequin-man (4).glb",
+      "size_bytes": 3316172,
+      "sha256": "489823cc4c25c07cc4a83b9c1b460e70e26e7492fbed7fc423dfc9f459b1d204"
+    },
+    {
+      "duplicate_filename": "mannequin-man (5).glb",
+      "size_bytes": 3316172,
+      "sha256": "489823cc4c25c07cc4a83b9c1b460e70e26e7492fbed7fc423dfc9f459b1d204"
+    },
+    {
+      "duplicate_filename": "mannequin-woman (1).glb",
+      "size_bytes": 3300764,
+      "sha256": "bbce7cbd0cb55a8071b64e31b07ebdb6aa2acfd8b94517f0b27b70b0a019db2e"
+    },
+    {
+      "duplicate_filename": "mannequin-woman (2).glb",
+      "size_bytes": 3300764,
+      "sha256": "bbce7cbd0cb55a8071b64e31b07ebdb6aa2acfd8b94517f0b27b70b0a019db2e"
+    }
+  ],
+  "assets": [
+    {
+      "source_filename": "0d5pz78p.glb",
+      "destination_path": "res://assets/models/unclassified/0d5pz78p.glb",
+      "category": "unclassified",
+      "size_bytes": 4113952,
+      "sha256": "9dc53c2cc94e3cb8f0b7377a6d83ceddab6af212cb34fcaffec65147a4d2bf44",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "5xn7g783.glb",
+      "destination_path": "res://assets/models/unclassified/5xn7g783.glb",
+      "category": "unclassified",
+      "size_bytes": 5136744,
+      "sha256": "3d2bc00cc05d655301ed9ba75e9d749f2060cb67e8f00b811759a5ab3a19dbb1",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "accordion-wall-drying-rack.glb",
+      "destination_path": "res://assets/models/laundry/accordion-wall-drying-rack.glb",
+      "category": "laundry",
+      "size_bytes": 371108,
+      "sha256": "8198c5e01611893f33c718f5b32cc5d6632f0c5b2909bca428f7a3ae7f106aa0",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "barista-tools.glb",
+      "destination_path": "res://assets/models/cafe/barista-tools.glb",
+      "category": "cafe",
+      "size_bytes": 464180,
+      "sha256": "73bc85ca6f7d5e13b5e1a69907eb1be058f05c93c64628ca5efc6d7aca621abc",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "bistro-table-set.glb",
+      "destination_path": "res://assets/models/cafe/bistro-table-set.glb",
+      "category": "cafe",
+      "size_bytes": 1020352,
+      "sha256": "8975418a376b88a95d586ac23d41d82882ffcb1e65a0f04fb735bafdba474cf7",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "cafe-counter.glb",
+      "destination_path": "res://assets/models/cafe/cafe-counter.glb",
+      "category": "cafe",
+      "size_bytes": 1960576,
+      "sha256": "52c165aa8d1a343da48284aead9903e961c7b7882e45939a0a8c97f61fa5e91e",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "cake-display-case.glb",
+      "destination_path": "res://assets/models/cafe/cake-display-case.glb",
+      "category": "cafe",
+      "size_bytes": 393428,
+      "sha256": "89da421ffed6115722c39dcdbd49abe47cf05c5b58068a67de3a870eae062a25",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "coffee-cups.glb",
+      "destination_path": "res://assets/models/cafe/coffee-cups.glb",
+      "category": "cafe",
+      "size_bytes": 729292,
+      "sha256": "402885a11aadda07d2531161dae7a80b54c97d253040c817504d674253c5524a",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "coffee-grinder.glb",
+      "destination_path": "res://assets/models/cafe/coffee-grinder.glb",
+      "category": "cafe",
+      "size_bytes": 457756,
+      "sha256": "3e03a3d73346549438595b3dea1466035a80a173a348075735d86e063ef31c1a",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "coin-washer-row.glb",
+      "destination_path": "res://assets/models/laundry/coin-washer-row.glb",
+      "category": "laundry",
+      "size_bytes": 445480,
+      "sha256": "8597e46a1801491f34039c68c2c1948fa92d203159d988523268d99ac74b65f6",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "espresso-machine.glb",
+      "destination_path": "res://assets/models/cafe/espresso-machine.glb",
+      "category": "cafe",
+      "size_bytes": 1340132,
+      "sha256": "e0152cbdb55b14e3d5e12b2a0cef47b7b0efd7ca83b44888359610cde1b83e53",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "ironing-board-with-iron.glb",
+      "destination_path": "res://assets/models/laundry/ironing-board-with-iron.glb",
+      "category": "laundry",
+      "size_bytes": 193008,
+      "sha256": "506af1f877069ae3b4d24e4236b9543bf8253e46a1c18089f4f5e6f6dbe0dc8a",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "laundry-baskets.glb",
+      "destination_path": "res://assets/models/laundry/laundry-baskets.glb",
+      "category": "laundry",
+      "size_bytes": 619944,
+      "sha256": "59d89216e7c36ddc1b2cc75f40be7f82d1e039d8fb36464f2fe7db53b0dca589",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "laundry-drop-off-counter.glb",
+      "destination_path": "res://assets/models/laundry/laundry-drop-off-counter.glb",
+      "category": "laundry",
+      "size_bytes": 93412,
+      "sha256": "b1c7e57aa1c0caa45ea5e2be008c48acd8d28488a6c74fd2a998a04f25e89cac",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "laundry-folding-counter.glb",
+      "destination_path": "res://assets/models/laundry/laundry-folding-counter.glb",
+      "category": "laundry",
+      "size_bytes": 220408,
+      "sha256": "3d8b3e649fd1e8aa134f1ebeed367ff534ca3da96d05990b7f24cdd9c62a2bd9",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "laundry-supply-shelf.glb",
+      "destination_path": "res://assets/models/laundry/laundry-supply-shelf.glb",
+      "category": "laundry",
+      "size_bytes": 602664,
+      "sha256": "563d05099d75274d23ae41e37bd2f71cc598b689dfe8475ca99f1ca3c27cb7ef",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "mannequin-man.glb",
+      "destination_path": "res://assets/models/characters/mannequin-man.glb",
+      "category": "characters",
+      "size_bytes": 3316172,
+      "sha256": "489823cc4c25c07cc4a83b9c1b460e70e26e7492fbed7fc423dfc9f459b1d204",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "mannequin-woman.glb",
+      "destination_path": "res://assets/models/characters/mannequin-woman.glb",
+      "category": "characters",
+      "size_bytes": 3300764,
+      "sha256": "bbce7cbd0cb55a8071b64e31b07ebdb6aa2acfd8b94517f0b27b70b0a019db2e",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "menu-board.glb",
+      "destination_path": "res://assets/models/cafe/menu-board.glb",
+      "category": "cafe",
+      "size_bytes": 246940,
+      "sha256": "8ad5f987489f9ef928d56347d97bdc6f6c9c1b3abc075ec3908fb3aa5af87b33",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "pastries.glb",
+      "destination_path": "res://assets/models/cafe/pastries.glb",
+      "category": "cafe",
+      "size_bytes": 762720,
+      "sha256": "d5f9a221692a4aefe1cc7d7ad9ab9fbbac340ab71c22f5740c3a1bd1c4fff57f",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "pour-over-set.glb",
+      "destination_path": "res://assets/models/cafe/pour-over-set.glb",
+      "category": "cafe",
+      "size_bytes": 487728,
+      "sha256": "7f9b704b19e4e17e7214c05af74efd1008fe50c6d6af7a00a866c311199ad95b",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "rhuf7ozl.glb",
+      "destination_path": "res://assets/models/unclassified/rhuf7ozl.glb",
+      "category": "unclassified",
+      "size_bytes": 24555316,
+      "sha256": "412d0e501541c29527d7a839b5c2d8982b63ac52fd5467ba2c507f75ef00e684",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "rolling-rail-of-bagged-shirts.glb",
+      "destination_path": "res://assets/models/laundry/rolling-rail-of-bagged-shirts.glb",
+      "category": "laundry",
+      "size_bytes": 211152,
+      "sha256": "9cca10458b950355c4848bea926152404c72fb392644000d4378e475d81fd223",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "sidewalk-sign.glb",
+      "destination_path": "res://assets/models/cafe/sidewalk-sign.glb",
+      "category": "cafe",
+      "size_bytes": 186628,
+      "sha256": "4b88c4f3b62921cccd8774f45ed4160b756d704ed7e1fe54dd4fd30d54032298",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "soap-vending-box.glb",
+      "destination_path": "res://assets/models/laundry/soap-vending-box.glb",
+      "category": "laundry",
+      "size_bytes": 263428,
+      "sha256": "38f904bf8e2804534f6d7e027f8a0fea39788cfd5f2fc1c604c45887dff5d54a",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "three-bag-laundry-sorter.glb",
+      "destination_path": "res://assets/models/laundry/three-bag-laundry-sorter.glb",
+      "category": "laundry",
+      "size_bytes": 310676,
+      "sha256": "63a11daea04cbc7db72d8abc8bbe6c378dd56f5ce6be3a0ca85a972685685651",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "top-load-washing-machine.glb",
+      "destination_path": "res://assets/models/laundry/top-load-washing-machine.glb",
+      "category": "laundry",
+      "size_bytes": 135224,
+      "sha256": "964922399fa823d08f5870c822859ebcbfbf15e9f75619b9816e4b560b63c775",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "village-bakery.glb",
+      "destination_path": "res://assets/models/environment/village-bakery.glb",
+      "category": "environment",
+      "size_bytes": 11292356,
+      "sha256": "c957542935c343d15484fa79410d9bd3add854562096870570fb36494774e847",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "washer-dryer-stack.glb",
+      "destination_path": "res://assets/models/laundry/washer-dryer-stack.glb",
+      "category": "laundry",
+      "size_bytes": 345056,
+      "sha256": "7733bae116c826f72f9338f5b198029f798c8ea5d80e37c16b1b16a18d83e9f9",
+      "licence_status": "NOT VERIFIED"
+    },
+    {
+      "source_filename": "wire-laundry-cart-with-rail.glb",
+      "destination_path": "res://assets/models/laundry/wire-laundry-cart-with-rail.glb",
+      "category": "laundry",
+      "size_bytes": 230548,
+      "sha256": "f03ed2af90251ce2b8947a708bbe898b603a0c42dfdbd44dcf67cbad2279c749",
+      "licence_status": "NOT VERIFIED"
+    }
+  ]
+}

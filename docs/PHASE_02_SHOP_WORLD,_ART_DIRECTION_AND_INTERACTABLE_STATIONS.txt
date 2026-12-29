@@ -1,0 +1,43 @@
+SAMPAY & KAPE — PHASE 2: SHOP WORLD, ART DIRECTION & INTERACTABLE STATIONS
+Godot 4.8 · Android + iOS
+
+Execute PHASE 2 only. Preserve the Phase 0–1 architecture.
+
+GOAL
+Build the first polished playable shop environment from the included original models. Use the reference images only for broad art direction: pastel, rounded, cozy, bright and readable. Design a distinct original Sampay & Kape layout and brand.
+
+LAYOUT
+- A connected two-zone interior: Kape café on one side, laundry on the other, linked by a wide open arch / passage.
+- Laundry zone: 3 washers, 1 dryer at the start, laundry intake counter, detergent shelf, folding station, baskets, and a clear walking lane.
+- Café zone: espresso counter, service counter, menu board, 2–3 small tables, chairs, display case, cup storage, and a welcoming queue point.
+- Shared décor: warm wood, mint wall panels, potted plants, soft lamps, hanging greenery, a simple shop sign and readable signs.
+- Exterior: a small street-facing storefront with a striped awning, big windows, a door, sidewalk, planters, and a shop sign reading “Sampay & Kape”.
+- Optional rear sampayan space visible from the interior or accessible later.
+
+TASKS
+1. Use the included two_zone_shop_shell.glb, storefront_facade.glb, shop_sign_blank.glb, and prop GLBs wherever suitable. Add colliders as separate simple collision shapes; do not use complex mesh collision for every small prop.
+2. Keep machines and station interaction zones clearly separated. Reserve enough floor area for customers and the player helper to pass each other.
+3. Create reusable scenes for WasherStation, DryerStation, FoldingStation, LaundryIntakeStation, CoffeeMachineStation, ServingCounter, and DecorationProp. Stations must have stable IDs and exported configuration values.
+4. Set up a fixed angled top-down camera with pinch/scroll zoom bounds. On a phone, the user must see the important stations without needing precision camera control. Use gentle camera easing and clamp the camera to shop boundaries.
+5. Add warm ambient light and one main directional light. Limit expensive dynamic shadows; use baked/fake ambient shading or simple low-cost alternatives where suitable.
+6. Add a small number of visual details: cloth decals, bottles, cushions, menu cards, wall trims, window light, and exterior plants. Avoid clutter that hides interaction targets.
+7. Make interactable objects visually identifiable with a subtle outline, highlight, or small prompt when selected. Do not use hover-only interaction.
+8. Add a shop name customization field, initially “Sampay & Kape”, and ensure the name is displayed on the sign and title screen.
+9. Add LOD / visibility / mesh simplification where necessary for mobile, and document the performance choices.
+
+TESTS
+- Walkable space remains clear; no station is blocked by décor.
+- Camera can show the whole shop on a 16:9 phone layout and can zoom modestly.
+- Each station receives a tap and shows the correct interaction prompt.
+- Interior and exterior visuals share consistent materials and branding.
+- No obvious Z-fighting, floating furniture, or overlapping counters.
+
+DONE WHEN
+The interior and exterior look like the same original cozy game, all key stations are visible and tappable, and performance is acceptable in a desktop preview.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

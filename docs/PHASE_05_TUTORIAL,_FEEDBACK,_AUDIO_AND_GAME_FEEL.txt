@@ -1,0 +1,35 @@
+SAMPAY & KAPE — PHASE 5: TUTORIAL, FEEDBACK, AUDIO & GAME FEEL
+Godot 4.8 · Android + iOS
+
+Execute PHASE 5 only. Keep the gameplay rules from Phase 4 unchanged unless a bug fix is necessary.
+
+GOAL
+Make every interaction satisfying, understandable, and cozy. Create a short skippable first-time tutorial and a polished feedback layer.
+
+TASKS
+1. Build a first-day tutorial under 60 seconds. Teach only the essential actions: accept a laundry ticket, start a wash, prepare one coffee, and serve the customer. Introduce folding and the sampayan only when the player reaches those steps.
+2. Use animated arrows, gentle pulses, short labels, and one highlighted station at a time. The tutorial must be skippable, replayable from Settings, and never block a player who already understands.
+3. Add satisfying micro-feedback: soft button bounce, small squash-and-stretch on UI elements, progress rings, washer bubbles, gentle steam, towel stack pop, coins drifting toward the counter, and a small “Combo!” flourish.
+4. Add original or properly licensed sound effects for: button tap, washer start, water swish, cycle complete, folding, cup placement, brewing, serving, coins, customer greeting, and day-end summary.
+5. Create a small set of calm original loopable music tracks or leave documented placeholders until music is supplied. Keep music and SFX on separate buses with independent volume controls.
+6. Add optional haptics on supported devices for meaningful events only: order accepted, task completed, and reward received. Respect the vibration setting and device availability.
+7. Add a reduced-motion setting that disables or shortens bouncing, floating particles, and camera motion.
+8. Give all feedback a clear hierarchy. Never use screen shake for ordinary actions, flashing red failure states, or loud repeated alerts.
+9. Ensure animations and particles are pooled or short-lived and do not create mobile performance spikes.
+
+TESTS
+- A first-time player can complete the tutorial without external instructions.
+- Tutorial can be skipped and replayed.
+- Every major action has visual feedback and an appropriate sound (or a documented placeholder).
+- Music / SFX / vibration / reduced motion settings persist after restart.
+- Reduced-motion mode removes nonessential bounces and camera movement.
+
+DONE WHEN
+The game communicates success, progress, and next actions clearly, and the first play session feels warm rather than stressful.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/characters/Staff.tscn" id="1_base"]
+
+[node name="StaffLaundry" instance=ExtResource("1_base")]
+model_path = "res://assets/models/characters/staff_laundry.glb"
+display_name = "Kuya Ben"
+staff_role = "Laundry"
+target_height = 1.72

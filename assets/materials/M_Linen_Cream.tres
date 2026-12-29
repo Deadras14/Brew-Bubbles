@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "M_Linen_Cream"
+albedo_color = Color(0.965, 0.945, 0.894, 1)
+roughness = 0.92

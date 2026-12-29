@@ -1,0 +1,43 @@
+SAMPAY & KAPE — PHASE 0: PROJECT AUDIT & FIRST RUN
+Godot 4.8 · Android + iOS
+
+You are now executing PHASE 0 for Sampay & Kape. Follow MASTER_RULES.txt exactly.
+
+GOAL
+Establish a clean, reproducible Godot 4.8 starting point. Do not add gameplay systems. The starter pack contains a preview project, original GLB props, textures, and UI icons. Import it and make the interior and storefront previews run before we build further.
+
+TASKS
+1. Inspect every project file, project.godot, both preview scenes, scripts, asset paths, and the asset manifest. If this is an empty project, create the minimal structure from the starter pack without destroying the existing work.
+2. Confirm the project opens in Godot 4.8. Check imported GLB files for correct scale, orientation, materials, and missing resources. Do not rename assets casually; update all references if a rename is necessary.
+3. Make `scenes/main.tscn` the initial scene. It should show the two-zone interior from an angled top-down camera. Keep the coffee area visually distinct from the laundry area. Ensure the main stations do not overlap.
+4. Keep `scenes/storefront_preview.tscn` available as a separate scene so I can preview the exterior façade.
+5. Confirm the on-screen OPEN SHOP button toggles the preview status only. Do not imply that the order or economy systems are implemented yet.
+6. Fix import or parse errors introduced by the starter pack. Do not redesign the whole scene or add gameplay.
+7. Add a concise `docs/PHASE_0_IMPORT_GUIDE.md` explaining how to open the project, import assets, run the interior preview with F6/F5, and open the storefront preview.
+8. If the model appearance needs changes, adjust the generated GLB source script and regenerate the affected GLB; keep the generated source in the project.
+
+DO NOT
+- Add customer AI, orders, money simulation, progression, save logic, staff, or weather.
+- Claim the placeholder characters are animated.
+- Add online services, ads, analytics, or in-app purchases.
+
+TESTS
+- Project imports without missing-resource warnings.
+- F5 launches the interior preview.
+- Interior room, washers, dryer, folding station, coffee counter, and décor are visible.
+- OPEN SHOP toggles its button and message.
+- Storefront preview opens and shows the shop façade.
+- No red parser errors appear in the Output panel.
+
+DELIVER
+Return complete changed files, import guide, exact test steps, unresolved issues, and a backup recommendation.
+
+DONE WHEN
+Both previews open in Godot 4.8, all included GLBs import, paths resolve, and no new parser errors remain.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

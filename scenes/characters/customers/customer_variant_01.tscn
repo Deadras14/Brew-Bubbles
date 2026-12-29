@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/characters/Customer.tscn" id="1_base"]
+
+[node name="CustomerVariant01" instance=ExtResource("1_base")]
+model_path = "res://assets/models/characters/customer_ren.glb"
+display_name = "Ren"
+target_height = 1.72
+show_name_label = false

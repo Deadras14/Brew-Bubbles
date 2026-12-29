@@ -1,0 +1,47 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/staff_actor.gd" id="1_staff_script"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_staff"]
+radius = 0.34
+height = 1.72
+
+[node name="Staff" type="CharacterBody3D"]
+script = ExtResource("1_staff_script")
+model_path = "res://assets/models/characters/staff_barista.glb"
+display_name = "Ate Mia"
+staff_role = "Barista"
+target_height = 1.72
+show_name_label = true
+enable_idle_bob = true
+
+[node name="ModelPivot" type="Node3D" parent="."]
+
+[node name="GroundCheck" type="Marker3D" parent="."]
+
+[node name="InteractionPoint" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0.55)
+
+[node name="NameLabelAnchor" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.02, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86, 0)
+shape = SubResource("CapsuleShape3D_staff")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.35
+target_desired_distance = 0.45
+radius = 0.36
+
+[node name="NameLabel" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.02, 0)
+visible = true
+billboard = 1
+no_depth_test = true
+modulate = Color(0.2, 0.37, 0.34, 1)
+outline_modulate = Color(1, 0.97, 0.91, 1)
+text = "Ate Mia
+Barista"
+font_size = 34
+outline_size = 10

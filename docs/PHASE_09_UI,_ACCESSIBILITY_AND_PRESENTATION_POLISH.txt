@@ -1,0 +1,44 @@
+SAMPAY & KAPE — PHASE 9: UI, ACCESSIBILITY & PRESENTATION POLISH
+Godot 4.8 · Android + iOS
+
+Execute PHASE 9 only. Preserve all gameplay and progression behaviour.
+
+GOAL
+Create a consistent, polished, readable mobile UI inspired by the clarity and friendliness of the reference images, while retaining an original Sampay & Kape identity.
+
+SCREENS
+- Title screen / shopfront with Play, Continue, Settings, Credits.
+- In-game HUD: day/time, open/close, currency, weather, order queue, goals, and quick station navigation.
+- Laundry order card and drink order card.
+- Station action panels for washer, dryer, folding, sampayan, coffee machine, and serving counter.
+- Supplies / upgrades shop, staff screen, customer journal, decorations, pause menu, day results, and settings.
+
+TASKS
+1. Establish one UI theme with consistent rounded panels, soft borders, clear typography, friendly icon style, and a limited pastel palette. Use the provided UI icons as starter assets where they fit.
+2. Rework the HUD for phone landscape. Keep important status information at top and the main station controls in thumb-friendly positions. The 3D shop should remain visible; avoid oversized permanent overlays.
+3. Add safe-area support for notches, rounded corners, and gesture navigation. Test 16:9, 19.5:9, and tablet-like aspect ratios.
+4. Use generous tap targets (aim 56–64 logical px where practical). Do not rely on hover, tiny drag handles, or keyboard shortcuts.
+5. Add readable labels / icons together; never communicate an important mechanic by colour alone. Include text alternatives for important status icons.
+6. Add settings for music, SFX, vibration, UI scale, text size, reduced motion, camera sensitivity, and confirmation before reset.
+7. Ensure every modal can close predictably, back navigation works, and accidental taps do not spend currency. All purchases show cost and effect before confirmation.
+8. Add a first-time onboarding helper and a “?” help button with short explanations.
+9. Add translations / localization structure for English and Filipino, even if only one language is fully authored initially. No hardcoded player-facing strings inside logic scripts.
+10. Profile UI draw calls and avoid rebuilding large control trees every frame. Use reusable scenes and data-driven cards.
+
+TESTS
+- All screens open and close without trapped modals.
+- No labels or buttons are clipped at supported aspect ratios.
+- Important interactions can be completed with one thumb and touch only.
+- Text remains readable at the largest UI scale.
+- Reduced-motion and audio settings persist.
+- Purchases always require a clear confirmation and cannot double-charge on double tap.
+
+DONE WHEN
+The UI is consistent, mobile-readable, accessible, and never hides the stations needed for play.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

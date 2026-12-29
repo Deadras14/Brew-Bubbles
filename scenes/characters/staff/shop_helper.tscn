@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/characters/Staff.tscn" id="1_base"]
+
+[node name="ShopHelper" instance=ExtResource("1_base")]
+model_path = "res://assets/models/characters/staff_manager.glb"
+display_name = "Tita Rose"
+staff_role = "Manager"
+target_height = 1.66
+show_name_label = false

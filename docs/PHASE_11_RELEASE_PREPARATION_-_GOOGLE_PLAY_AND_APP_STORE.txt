@@ -1,0 +1,36 @@
+SAMPAY & KAPE — PHASE 11: RELEASE PREPARATION — GOOGLE PLAY & APP STORE
+Godot 4.8 · Android + iOS
+
+Execute PHASE 11 only. Before giving platform-specific instructions, check the current official Godot 4.8 export documentation, Google Play Console requirements, and Apple App Store / Xcode requirements. Use official sources and state the date checked. Requirements change, so do not rely on old assumptions.
+
+GOAL
+Prepare a release candidate for an offline Android and iOS cozy game. Do not submit or publish anything on my behalf.
+
+TASKS
+1. Verify the current Godot 4.8 Android and iOS export workflow and required SDK / JDK / Xcode versions from official documentation.
+2. Guide me through Android export templates, application ID, version code, version name, icon, signing keystore, release AAB, and internal testing track. Do not ask me to paste passwords or private signing keys into chat.
+3. Guide me through iOS export using a Mac and Xcode: bundle identifier, signing team, provisioning, icons, launch screen, device test, and archive/export. Keep credentials private.
+4. Create original store assets: app icon, feature graphic, phone screenshots, short description, long description, keywords, and a short trailer storyboard. Use actual game screenshots, not mockups presented as gameplay.
+5. Draft a privacy policy appropriate to the actual app. State clearly what data is collected (ideally none beyond local save) and do not invent policies or SDKs that are not in the project.
+6. Help answer age rating / content questionnaire based only on actual game content. Do not guess answers.
+7. Check app size, performance, offline launch, crash behaviour, accessibility, permissions, and platform-specific requirements.
+8. Keep ads, analytics, subscriptions, and in-app purchases disabled unless I explicitly approve a later design and implementation.
+9. Prepare a final release checklist and a rollback / hotfix plan.
+10. Clearly distinguish completed export files, build steps that I must run on my machine, and store approval steps that only the account owner can perform.
+
+TESTS
+- Signed Android AAB installs and launches on a real test device.
+- iOS archive / test build installs through the supported Apple test workflow on a real device.
+- App opens and plays offline.
+- Save data persists after force close and update test where feasible.
+- Store listing assets and policy statements match the actual build.
+
+DONE WHEN
+The game is prepared for internal testing on both stores, with current official requirements checked and a truthful release checklist. Store acceptance cannot be guaranteed by an AI assistant.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

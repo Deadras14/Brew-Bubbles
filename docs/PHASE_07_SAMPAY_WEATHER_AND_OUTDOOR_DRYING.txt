@@ -1,0 +1,39 @@
+SAMPAY & KAPE — PHASE 7: SAMPAY WEATHER & OUTDOOR DRYING
+Godot 4.8 · Android + iOS
+
+Execute PHASE 7 only. Integrate with the Phase 4 laundry flow and existing save data.
+
+GOAL
+Make weather a meaningful, charming strategy choice and establish Sampay & Kape’s signature sampayan feature.
+
+WEATHER STATES
+- Sunny: clothes can air-dry on the outdoor line with a satisfying visual breeze and a modest speed / cost benefit.
+- Cloudy: forecast shows a clear chance of rain, with enough warning for the player to bring clothes inside.
+- Rainy: outdoor laundry is not available. The dryer remains a safe alternative. The café has a warmer, rain-cozy atmosphere and slightly increased interest in hot drinks.
+
+TASKS
+1. Create a local deterministic weather schedule per in-game day. Do not use internet weather APIs. Save the forecast / current weather state so app restarts do not randomize an active day unfairly.
+2. Add a readable weather icon and forecast strip to the HUD. The player must know the day’s weather before accepting time-sensitive laundry.
+3. Add wind, soft cloud movement, rain particles outside the shop windows, puddle decals, gentle reflections, and suitable ambient sounds. Keep all effects low-cost and optional under reduced-motion / low-performance settings.
+4. Add a Sampayan station with hang / retrieve interactions. Clothes must visibly move from basket → line → dry / retrieved state. Use simple visual state changes or a small animation rather than complex cloth simulation.
+5. When rain is approaching, show a clear, fair warning and a highlighted bring-in action. Provide enough time and do not destroy or heavily penalize an order if the player misses the warning.
+6. If rain starts while clothes are still outside, make the consequence recoverable: move the laundry to a damp-but-safe state, allow another drying cycle, and show a clear explanation. Do not lose an order or charge the player unfairly.
+7. Add a roofed / indoor backup rack or dryer so the player can always complete an order.
+8. Balance weather so sunny / cloudy / rainy days all have advantages, not one permanently best strategy.
+
+TESTS
+- Sunny weather enables and rewards line-drying.
+- Cloudy weather warns before rain and allows the player to retrieve clothes.
+- Rainy weather disables outdoor line-drying but allows indoor completion.
+- Interrupted rain never soft-locks an order.
+- Weather and active laundry state persist correctly after app restart.
+
+DONE WHEN
+The player changes their laundry plan based on weather, understands the forecast, and feels clever rather than punished.
+
+
+PASTE ORDER
+1. Paste MASTER_RULES.txt first.
+2. Paste this complete phase prompt second.
+3. Attach the latest project ZIP and relevant error screenshots.
+4. Do not move to the next phase until this phase passes its Done When checklist.

@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/characters/Customer.tscn" id="1_base"]
+
+[node name="CustomerMina" instance=ExtResource("1_base")]
+model_path = "res://assets/models/characters/customer_mina.glb"
+display_name = "Mina"
+variant_id = "customer_mina"
+target_height = 1.68
